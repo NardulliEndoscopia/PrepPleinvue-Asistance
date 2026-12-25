@@ -8,7 +8,7 @@ App React/Vite con soporte multilingüe (14 idiomas) y narración de audio por I
 1. Ve a [vercel.com](https://vercel.com) y crea cuenta con GitHub
 2. Haz `npm install` local primero
 3. Arrastra esta carpeta entera a Vercel
-4. Añade variable de entorno: `GEMINI_API_KEY`
+4. No añadas claves de Gemini a la compilación del navegador. La narración por IA requiere una integración de servidor segura.
 5. ¡Deploy!
 
 ### Opción B — Via GitHub
@@ -24,7 +24,7 @@ git remote add origin https://github.com/TU_USUARIO/colonoscopia-app.git
 git push -u origin main
 ```
 3. En [vercel.com](https://vercel.com) → New Project → importar repo
-4. Añadir variable: `GEMINI_API_KEY = AIzaSyD5fWL3vdeA0V-Xkgt-UCyvBhRxy5KhuIk`
+4. No publiques claves API ni las incluyas en variables incorporadas al JavaScript del navegador. Si se habilita Gemini, conserva la clave únicamente en el servidor.
 5. Deploy ✅
 
 ## 💻 Desarrollo local
